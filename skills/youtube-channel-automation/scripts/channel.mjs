@@ -14,7 +14,8 @@ const USAGE = `Usage: yt-channel <command> <channel folder> [video] [options]
   avatars <folder>           the avatars in your HeyGen account, to choose one
   new <folder> <video>       create videos/<video>/ with empty files
   status <folder>            every video and its next step
-  make <folder> <video>      build the video from script.json (--render for the MP4)
+  make <folder> <video>      build the video from script.json (--render for the MP4,
+                             --no-voice for a silent one)
   check <folder> <video>     title, tags, facts, repetition, files
   approve <folder> <video>   you watched it and it can go out
   connect <folder>           sign in to YouTube
@@ -154,7 +155,7 @@ const commands = {
     if (!v.script?.scenes?.length) stop("script.json has no scenes yet");
     const { buildVideo } = await import("./video.mjs");
     const own = v.video.thumbnail && v.video.thumbnail !== "thumbnail.jpg" ? v.video.thumbnail : null;
-    const { files, seconds } = await buildVideo({ dir: v.dir, script: v.script, title: v.video.title || v.slug, thumbnailText: v.video.thumbnailText, avatar: v.script.avatar === false ? null : c.avatar, brand: c.brand, voice: c.voice, render: flags.has("--render") });
+    const { files, seconds } = await buildVideo({ dir: v.dir, script: v.script, title: v.video.title || v.slug, thumbnailText: v.video.thumbnailText, avatar: v.script.avatar === false ? null : c.avatar, brand: c.brand, voice: flags.has("--no-voice") ? null : c.voice, render: flags.has("--render") });
     if (flags.has("--render")) { Object.assign(v.video, { captions: null, usesAvatar: v.script.avatar !== false && !!c.avatar?.id && v.script.scenes.some((s) => s.say) }, files, own && { thumbnail: own }); v.save(); }
     console.log(flags.has("--render") ? `Made ${join(v.dir, files.video)}, ${seconds.toFixed(1)} s` : "The project is ready. Add --render for the MP4.");
   },

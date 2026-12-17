@@ -12,14 +12,14 @@ This is the [example channel](skills/youtube-channel-automation/examples/calenda
 
 ## Quickstart
 
-You need Node 22+ and `ffmpeg`. The AI voice also needs Python with `kokoro-onnx` and `soundfile`; without it, set `"voice": null` and the videos are silent.
+You need Node 22+ and `ffmpeg`. The AI voice also needs Python with `kokoro-onnx` and `soundfile`; without it, add `--no-voice` to `make`, or set `"voice": null` in `channel.json`, and the videos are silent.
 
-**See it work first.** This makes the example video, with no keys and no YouTube account:
+**See it work first.** This makes the example video without sound, with no keys, no Python and no YouTube account:
 
 ```bash
 npm install -g github:PalmerFly/youtube-channel-automation
 git clone https://github.com/PalmerFly/youtube-channel-automation.git
-yt-channel make youtube-channel-automation/skills/youtube-channel-automation/examples/calendar-facts leap-years --render
+yt-channel make youtube-channel-automation/skills/youtube-channel-automation/examples/calendar-facts leap-years --render --no-voice
 ```
 
 **Then start your own channel:**
