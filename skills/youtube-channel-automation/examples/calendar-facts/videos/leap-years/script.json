@@ -1,0 +1,11 @@
+{
+  "format": "16:9",
+  "scenes": [
+    { "type": "title", "text": "1900 was not a leap year", "say": "Nineteen hundred was not a leap year. The rule most of us learn is almost right." },
+    { "type": "stat", "value": "365.2422", "label": "days in the year the seasons follow", "say": "The year the seasons follow lasts a bit more than three hundred and sixty-five days." },
+    { "type": "point", "text": "One extra day every 4 years is slightly too much", "label": "The calendar would slowly run late", "say": "One extra day every four years is slightly too much, so the calendar would slowly drift away from the seasons." },
+    { "type": "list", "text": "So the rule has three parts", "items": ["Divisible by 4: leap year", "Unless divisible by 100", "Unless also divisible by 400"], "say": "So the rule has three parts. Divisible by four, unless it's divisible by one hundred, unless it's also divisible by four hundred." },
+    { "type": "point", "text": "That's why 2000 had a February 29", "say": "That's why two thousand had a February twenty-ninth." },
+    { "type": "end", "text": "The next one skipped is 2100", "label": "Calendar Facts", "say": "The next one we skip is twenty-one hundred." }
+  ]
+}

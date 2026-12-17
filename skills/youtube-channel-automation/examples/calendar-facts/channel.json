@@ -1,0 +1,14 @@
+{
+  "name": "Calendar Facts",
+  "about": "Why dates, clocks and calendars work the way they do.",
+  "audience": "Curious people with no background in astronomy",
+  "topics": ["leap years", "time zones", "calendar reforms"],
+  "avoid": ["horoscopes"],
+  "language": "en",
+  "category": "27",
+  "timeZone": "America/New_York",
+  "slots": ["Tue 17:00", "Fri 17:00"],
+  "voice": "af_heart",
+  "ai": { "provider": "gemini", "model": "" },
+  "brand": { "background": "#14213D", "surface": "#1F2F54", "ink": "#FFFFFF", "muted": "#C3CBDD", "accent": "#FCA311", "font": "Inter" }
+}

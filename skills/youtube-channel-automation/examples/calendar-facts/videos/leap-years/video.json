@@ -1,0 +1,28 @@
+{
+  "title": "Why 1900 wasn't a leap year (and 2000 was)",
+  "thumbnailText": "The missing day",
+  "description": "Every four years, February gets an extra day. Except when it doesn't: the rule has three parts, and they explain why 1900 was skipped and 2000 wasn't.\n\nSource: U.S. Naval Observatory, https://aa.usno.navy.mil/faq/leap_years",
+  "tags": [
+    "leap year",
+    "calendar",
+    "gregorian calendar",
+    "february 29"
+  ],
+  "category": "27",
+  "language": "en",
+  "madeForKids": false,
+  "syntheticMedia": false,
+  "facts": [
+    {
+      "text": "Every year divisible by 4 is a leap year, except years divisible by 100, unless they are divisible by 400. 1900 and 2100 are not leap years; 2000 is, with a February 29.",
+      "source": "https://aa.usno.navy.mil/faq/leap_years"
+    },
+    {
+      "text": "The mean tropical year is about 365.2422 days.",
+      "source": "https://aa.usno.navy.mil/faq/leap_years"
+    }
+  ],
+  "video": null,
+  "thumbnail": null,
+  "captions": null
+}

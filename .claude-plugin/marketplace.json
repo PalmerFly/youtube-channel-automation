@@ -1,0 +1,8 @@
+{
+  "name": "youtube-channel-automation",
+  "description": "Open-source YouTube channel automation for long videos and Shorts: topics, scripts, AI voice or AI avatar, thumbnails, scheduling and reports, with your approval.",
+  "owner": { "name": "PalmerFly", "url": "https://github.com/PalmerFly" },
+  "plugins": [
+    { "name": "youtube-channel-automation", "source": "./", "description": "Open-source YouTube channel automation for long videos and Shorts: topics, scripts, AI voice or AI avatar, thumbnails, scheduling and reports, with your approval." }
+  ]
+}

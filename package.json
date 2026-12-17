@@ -1,0 +1,12 @@
+{
+  "name": "youtube-channel-automation",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source YouTube channel automation for long videos and Shorts: topics, scripts, AI voice or AI avatar, thumbnails, scheduling and reports, with your approval.",
+  "type": "module",
+  "license": "MIT",
+  "bin": { "yt-channel": "skills/youtube-channel-automation/scripts/channel.mjs" },
+  "engines": { "node": ">=22" },
+  "files": ["skills", "LICENSE", "README.md"],
+  "scripts": { "test": "node --test skills/youtube-channel-automation/tests/*.test.mjs" }
+}

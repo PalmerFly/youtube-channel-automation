@@ -1,0 +1,9 @@
+{
+  "name": "youtube-channel-automation",
+  "version": "0.1.0",
+  "description": "Open-source YouTube channel automation for long videos and Shorts: topics, scripts, AI voice or AI avatar, thumbnails, scheduling and reports, with your approval.",
+  "author": { "name": "PalmerFly", "url": "https://github.com/PalmerFly" },
+  "homepage": "https://github.com/PalmerFly/youtube-channel-automation",
+  "repository": "https://github.com/PalmerFly/youtube-channel-automation",
+  "license": "MIT"
+}
