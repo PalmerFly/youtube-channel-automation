@@ -173,7 +173,10 @@ None of this exists yet. If you need one of these, [open an issue](https://githu
 
 - [How to automate a YouTube channel](docs/how-to-automate-a-youtube-channel.md)
 - [How to connect the YouTube API to upload videos](docs/connect-youtube-api.md)
+- [How to make YouTube Shorts automatically](docs/how-to-make-youtube-shorts-automatically.md)
 - [Open-source YouTube automation tools compared](docs/open-source-youtube-automation-tools.md)
+
+What changed in each version is in the [changelog](CHANGELOG.md).
 
 ## FAQ
 
