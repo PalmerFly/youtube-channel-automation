@@ -116,6 +116,12 @@ The repository is also an agent skill, so a coding agent can do the research and
 npx skills add PalmerFly/youtube-channel-automation
 ```
 
+Or from npm, in your project's folder (it copies the skill into `.claude/` and never overwrites a file you changed):
+
+```bash
+npx youtube-channel-automation
+```
+
 Then ask: "Set up a YouTube channel about the history of everyday objects and make the first video".
 
 ## AI avatar
