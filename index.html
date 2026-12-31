@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI YouTube automation you run on your own computer</title>
+<meta name="description" content="Automate a YouTube channel with AI and no subscription: scripts from your sources, a local AI voice or a HeyGen avatar, thumbnails, and uploads scheduled only after you approve. Free, MIT-licensed.">
+<link rel="canonical" href="https://palmerfly.github.io/youtube-channel-automation/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AI YouTube automation you run on your own computer">
+<meta property="og:description" content="Scripts from your sources, a local AI voice or a HeyGen avatar, thumbnails, and uploads scheduled after you approve. Free, MIT-licensed.">
+<meta property="og:url" content="https://palmerfly.github.io/youtube-channel-automation/">
+<meta property="og:image" content="https://palmerfly.github.io/youtube-channel-automation/example.gif">
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--muted:#5c5c5c;--line:#e4e4e4;--soft:#f6f6f4;--accent:#c4302b}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--fg:#ececec;--muted:#a8a8a8;--line:#2c2c2c;--soft:#1d1d1d;--accent:#ff5a52}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+h1{font-size:2.1rem;line-height:1.2;margin:0 0 16px}
+h2{font-size:1.4rem;margin:56px 0 12px}
+h3{font-size:1.05rem;margin:24px 0 4px}
+.lead{font-size:1.12rem}
+a{color:var(--accent)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin:24px 0}
+.btn{display:inline-block;padding:10px 18px;border-radius:8px;border:1px solid var(--line);text-decoration:none;color:var(--fg);font-weight:600}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:#fff}
+img{max-width:100%;height:auto;border-radius:10px;border:1px solid var(--line)}
+figure{margin:24px 0}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:6px}
+pre{background:var(--soft);border:1px solid var(--line);border-radius:8px;padding:14px;overflow-x:auto;font-size:.88rem;line-height:1.5}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace}
+table{width:100%;border-collapse:collapse;font-size:.95rem;margin:12px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600}
+ol li,ul li{margin-bottom:6px}
+footer{margin-top:64px;padding-top:20px;border-top:1px solid var(--line);font-size:.9rem;color:var(--muted)}
+</style>
+</head>
+<body>
+<main>
+
+<h1>AI YouTube automation that runs on your own computer</h1>
+<p class="lead">This free, MIT-licensed tool uses AI to do the repetitive work of a YouTube channel: it suggests topics, writes each script from sources you choose, renders the video with a local AI voice or a HeyGen AI avatar, makes the thumbnail, and schedules the upload through the official YouTube Data API once you approve it. It is made for small channels, faceless or with a presenter, that want AI to do the work and still have the final say on every video.</p>
+
+<div class="btns">
+  <a class="btn primary" href="https://github.com/PalmerFly/youtube-channel-automation">Get it on GitHub</a>
+  <a class="btn" href="#costs">What it costs</a>
+</div>
+
+<figure>
+  <img src="example.gif" width="800" height="450" alt="A 34-second example video: animated text with captions explains why 1900 was not a leap year">
+  <figcaption>A 34-second example video, with the voice, captions and animation rendered on a laptop.</figcaption>
+</figure>
+
+<h2>From a topic to a scheduled upload</h2>
+<ol>
+  <li><strong>Topics.</strong> The AI proposes five ideas from your channel's subjects and from how your past videos did. You pick one.</li>
+  <li><strong>Script.</strong> It writes a Short (under a minute, vertical) or a long video (up to 20 minutes) scene by scene, from the web pages you give it as sources. Numbers without a source don't pass the check.</li>
+  <li><strong>Video.</strong> Animated text, your images and captions, with a Kokoro voice made on your computer or a HeyGen avatar that presents. You can also drop in your own MP4.</li>
+  <li><strong>Thumbnail, title, description and tags.</strong> Written with the script and checked against YouTube's limits (100 characters for the title, 5,000 for the description).</li>
+  <li><strong>Your approval.</strong> You watch it and say yes. If the video or its texts change afterwards, the approval is cancelled.</li>
+  <li><strong>Upload.</strong> It goes up as private and is set to go public at your channel's next free slot, such as Tuesday and Friday at 17:00.</li>
+  <li><strong>Report.</strong> Each video's views are compared with your channel's median, which feeds the next round of topics.</li>
+</ol>
+
+<h2 id="costs">What AI YouTube automation costs here</h2>
+<p>There is no subscription. Without the optional avatar, the only running cost is the AI model that writes, and it can be zero.</p>
+<table>
+  <tr><th>Part</th><th>Cost</th></tr>
+  <tr><td>The tool</td><td>Free, MIT license</td></tr>
+  <tr><td>Voice, captions, video and thumbnail</td><td>Free: rendered on your computer with Kokoro, ffmpeg and HyperFrames</td></tr>
+  <tr><td>Topics and scripts</td><td>Your AI provider's price per use, or free with a local model in Ollama</td></tr>
+  <tr><td>Uploading to YouTube</td><td>Free within the API's daily limit: 100 uploads a day per Google Cloud project</td></tr>
+  <tr><td>AI avatar (optional)</td><td>Your HeyGen account, charged per spoken line. An unchanged line is never ordered twice</td></tr>
+</table>
+
+<h2>Choose the AI that writes</h2>
+<p>Topics and scripts can come from OpenAI (ChatGPT's models), Google Gemini, Anthropic Claude, OpenRouter, DeepSeek, or a local model in Ollama with no key at all. Any other service with an OpenAI-compatible API works too. If you use Claude Code or another coding agent, it can install the tool as an agent skill and do the research and writing itself, without a separate API key.</p>
+
+<h2>Faceless or with an AI presenter</h2>
+<p>Without an avatar, videos are animated text with a voice, so nobody appears on camera: a common setup for faceless channels. With a HeyGen avatar, the presenter fills the screen in its scenes and stays in a corner while text is on screen, in long videos and in vertical Shorts.</p>
+
+<h2>Why AI doesn't publish on its own here</h2>
+<p>YouTube doesn't let channels earn money from <a href="https://support.google.com/youtube/answer/1311392">mass-produced or repetitive content</a>. So the tool refuses a script that repeats more than 30% of an earlier one, checks facts against their sources, asks you whether each video is made for kids and whether it shows realistic AI-generated content, and never uploads a video you haven't approved. That doesn't guarantee monetization; it keeps a person in charge of what goes out.</p>
+
+<h2>Try it in one command</h2>
+<p>With Node 22+ and <code>ffmpeg</code> installed, this renders the example video, silent, with no API keys and no YouTube account:</p>
+<pre><code>npm install -g github:PalmerFly/youtube-channel-automation
+git clone https://github.com/PalmerFly/youtube-channel-automation.git
+yt-channel make youtube-channel-automation/skills/youtube-channel-automation/examples/calendar-facts leap-years --render --no-voice</code></pre>
+<p>Setting up your own channel and connecting YouTube is explained in the <a href="https://github.com/PalmerFly/youtube-channel-automation#quickstart">README on GitHub</a>.</p>
+
+<h2>Other open-source options</h2>
+<p>If you want a web dashboard, several channels, stock footage or AI-generated clips, <a href="https://github.com/darkzOGx/youtube-automation-agent">YouTube Automation Agent</a> has more features. If you want daily videos from stock footage without reviewing them, <a href="https://github.com/metiutek/tube-assistant">TubeAssistant</a> runs from Telegram. This tool is for fewer videos, each with sources and your approval. The details are in the <a href="https://github.com/PalmerFly/youtube-channel-automation/blob/main/docs/open-source-youtube-automation-tools.md">comparison of open-source YouTube automation tools</a>.</p>
+
+<h2>Questions</h2>
+<h3>Is there an AI YouTube automation tool without a subscription?</h3>
+<p>Yes, this one. It is free and runs on your computer. You pay your AI provider per use, or nothing with a local model in Ollama; the optional HeyGen avatar is billed by HeyGen.</p>
+<h3>Can AI run a YouTube channel on its own?</h3>
+<p>It can do most of the work, but here it doesn't publish on its own. You choose the topic and approve each video before it is uploaded.</p>
+<h3>Can I use ChatGPT or Claude to automate my YouTube channel?</h3>
+<p>Yes. Set OpenAI or Anthropic as the provider with your API key, or use Claude Code as an agent that runs the tool for you.</p>
+<h3>Does it make YouTube Shorts?</h3>
+<p>Yes. A Short is a vertical video under a minute, written in 4 to 6 scenes. See <a href="https://github.com/PalmerFly/youtube-channel-automation/blob/main/docs/how-to-make-youtube-shorts-automatically.md">how to make YouTube Shorts automatically</a>.</p>
+<h3>Can YouTube channels with AI videos be monetized?</h3>
+<p>YouTube allows AI tools, but it doesn't monetize mass-produced or repetitive videos, and it asks you to disclose realistic AI-generated content. The tool asks that question for every video.</p>
+
+<h2>Limits</h2>
+<p>Videos are animated text and your own images, with no stock footage or music. Reports use public numbers (views, likes, comments), not click-through rate or retention. It has been tested on macOS. This is a first version: uploading, the AI providers and HeyGen are tested with local stand-ins, not with each real service, so keep your first video private and check it in YouTube Studio.</p>
+
+<h2>Guides</h2>
+<ul>
+  <li><a href="https://github.com/PalmerFly/youtube-channel-automation/blob/main/docs/how-to-automate-a-youtube-channel.md">How to automate a YouTube channel</a></li>
+  <li><a href="https://github.com/PalmerFly/youtube-channel-automation/blob/main/docs/connect-youtube-api.md">How to connect the YouTube API to upload videos</a></li>
+</ul>
+
+<footer>
+  <a href="https://github.com/PalmerFly/youtube-channel-automation">YouTube Channel Automation on GitHub</a> · MIT license · Not affiliated with YouTube, Google, HeyGen or any AI provider.
+</footer>
+
+</main>
+</body>
+</html>
