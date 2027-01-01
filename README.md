@@ -1,6 +1,6 @@
 # YouTube Channel Automation: open source and self-hosted
 
-YouTube Channel Automation is an open-source tool that runs a YouTube channel from your own computer, from the idea to the report, for long videos and Shorts. It proposes topics, writes scripts from your sources, makes videos with an AI voice or an AI avatar, creates the thumbnails, and uploads and schedules them on YouTube after you approve. Then it compares each video with the rest of your channel to choose what comes next.
+YouTube Channel Automation is an open-source, self-hosted AI YouTube channel manager: it runs a channel from your own computer, from the idea to the report, for long videos and Shorts. It proposes topics, writes scripts from your sources, makes videos with an AI voice or an AI avatar, creates the thumbnails, and uploads and schedules them on YouTube after you approve. Then it compares each video with the rest of your channel to choose what comes next.
 
 It works with OpenAI, Gemini, Claude, OpenRouter, DeepSeek and local models with Ollama. The voice, the captions, the thumbnail and the video are made on your computer, so you only pay for the AI that writes. The AI avatar is optional and uses your HeyGen account. You can also bring your own MP4s.
 
@@ -189,6 +189,10 @@ What changed in each version is in the [changelog](CHANGELOG.md).
 ### Can I automate a YouTube channel for free?
 
 Almost. This tool is free and open source, the voice and the video are made on your computer, and the YouTube API is free within its daily limit. The AI that writes is paid unless you use a local model with Ollama, and so is the optional avatar.
+
+### Is it an AI YouTube channel manager?
+
+Yes, for making and publishing videos: it proposes topics, writes scripts, makes the videos, schedules the uploads and reports their views. It doesn't answer comments, and each channel has its own folder instead of one shared dashboard.
 
 ### Can it run a faceless YouTube channel?
 
